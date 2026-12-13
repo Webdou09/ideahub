@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | Idea Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="CSCC logo">
+    <p>IDEA HUB</p>
+    <button type="button" id="back">go back</button>
+  </header>
+
+  <main>
+    <h1>REGISTER</h1>
+    <form id="signup-form">
+      <div class="field">
+        <label for="full_name">full name (optional)</label>
+        <input id="full_name" name="full_name" type="text" maxlength="100" autocomplete="name">
+        <p class="error" id="full_name-error" role="alert" hidden></p>
+      </div>
+      <div class="field">
+        <label for="username">user name</label>
+        <input id="username" name="username" type="text" required maxlength="30" autocomplete="username">
+        <p class="error" id="username-error" role="alert" hidden></p>
+      </div>
+      <div class="field">
+        <label for="email">email</label>
+        <input id="email" name="email" type="email" required maxlength="255" autocomplete="email">
+        <p class="error" id="email-error" role="alert" hidden></p>
+      </div>
+      <div class="field">
+        <label for="password">password</label>
+        <input id="password" name="password" type="password" required minlength="8" autocomplete="new-password">
+        <p class="error" id="password-error" role="alert" hidden></p>
+      </div>
+      <div class="field">
+        <label for="confirm">confirm password</label>
+        <input id="confirm" name="confirm" type="password" required autocomplete="new-password">
+        <p class="error" id="confirm-error" role="alert" hidden></p>
+      </div>
+      <p class="error" id="form-error" role="alert" hidden></p>
+      <div class="actions">
+        <button class="button" type="submit">create</button>
+        <p>you already have an account? <a href="login.html">log in</a></p>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

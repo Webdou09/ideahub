@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Idea Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="CSCC logo">
+    <p>IDEA HUB</p>
+    <button type="button" id="back">go back</button>
+  </header>
+
+  <main>
+    <h1>log in</h1>
+    <form id="login-form">
+      <div class="field">
+        <label for="username">user name</label>
+        <input id="username" name="username" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="password">password</label>
+        <input id="password" name="password" type="password" required autocomplete="current-password">
+        <p class="error" id="form-error" role="alert" hidden></p>
+      </div>
+      <div class="actions">
+        <button class="button" type="submit">log in</button>
+        <p>you don’t have an account? <a href="signup.html">create</a></p>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propose | Idea Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png
+    " alt="CSCC logo">
+    <p>IDEA HUB</p>
+    <button type="button" id="back">go back</button>
+  </header>
+
+  <main>
+   <h1>propose idea</h1>
+<form id="idea-form">
+  <div class="field"><label for="title">title</label><input id="title" name="title" maxlength="150" required></div>
+  <div class="field"><label for="category">category</label>
+    <select id="category" name="category">
+      <option>project</option><option>event</option><option>improvement</option>
+    </select></div>
+  <div class="field"><label for="description">description</label><textarea id="description" name="description" required></textarea></div>
+  <button class="button">send for review</button>
+  <p class="error" id="form-error" role="status" hidden></p>
+</form>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/propose.js"></script>
+</body>
+</html>

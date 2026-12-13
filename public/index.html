@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dashboard | Idea Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png
+    " alt="CSCC logo">
+    <p>IDEA HUB</p>
+    <button type="button" id="back">go back</button>
+  </header>
+
+  <main>
+   <h1>ideas</h1>
+<a href="propose.html">propose idea</a> · <a href="profile.html">profile</a>
+<form id="filters">
+  <div class="field"><label for="search">search</label><input id="search" name="search" type="search"></div>
+  <div class="field"><label for="category">category</label>
+    <select id="category" name="category">
+      <option value="">all</option><option>project</option><option>event</option><option>improvement</option>
+    </select></div>
+  <div class="field"><label for="sort">sort by</label>
+    <select id="sort" name="sort"><option>recent</option><option>popular</option></select></div>
+</form>
+<p class="error" id="form-error" hidden></p>
+<div id="list"></div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

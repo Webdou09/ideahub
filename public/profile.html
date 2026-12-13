@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile | Idea Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png
+    " alt="CSCC logo">
+    <p>IDEA HUB</p>
+    <button type="button" id="back">go back</button>
+  </header>
+
+  <main>
+    <p class="error" id="form-error" hidden></p>
+<section id="view">
+  <img class="avatar" id="avatar" src="images/profile.png" alt="profile picture">
+  <h1 id="username-text"></h1>
+  <p id="name-text"></p>
+  <h2>bio</h2>
+  <p id="bio-text"></p>
+  <div class="actions">
+    <button class="button" type="button" id="edit">edit</button>
+    <a href="#" id="logout">log out</a>
+    <a href="propose.html">propose idea</a>
+    <a href="my-ideas.html">my ideas</a>
+  </div>
+</section>
+<form id="profile-form" hidden>
+  <div class="field"><label for="full_name">full name</label><input id="full_name" name="full_name" maxlength="100"></div>
+  <div class="field"><label for="username">user name</label><input id="username" name="username" maxlength="30" required></div>
+  <div class="field"><label for="avatar_url">picture link</label><input id="avatar_url" name="avatar_url" type="url"></div>
+  <div class="field"><label for="bio">bio</label><textarea id="bio" name="bio"></textarea></div>
+  <button class="button">save</button>
+</form>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

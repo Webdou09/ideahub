@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My ideas | Idea Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png
+    " alt="CSCC logo">
+    <p>IDEA HUB</p>
+    <button type="button" id="back">go back</button>
+  </header>
+
+  <main>
+<p class="error" id="form-error" hidden></p>
+<div id="idea"></div>
+<h2>discussion</h2>
+<div id="comments"></div>
+<p id="guest" hidden><a href="login.html">log in</a> to vote or comment</p>
+<form id="comment-form" hidden>
+  <div class="field"><label for="content">your comment</label><textarea id="content" name="content" required></textarea></div>
+  <button class="button">comment</button>
+</form>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/idea.js"></script>
+</body>
+</html>
